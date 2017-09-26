@@ -1,0 +1,1 @@
+Welcome to the funny-tazzin wiki! this is a very funny tazzin
